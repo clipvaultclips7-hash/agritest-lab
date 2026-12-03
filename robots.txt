@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://clipvaultclips7-hash.github.io/agritest-lab/sitemap.xml
